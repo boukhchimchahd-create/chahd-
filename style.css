@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>CV - Chahed Boukhchim</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<div class="cv-container">
+
+    <!-- LEFT SIDEBAR -->
+    <aside class="sidebar">
+        <div class="profile">
+            <img src="C:\Users\boukhchim\OneDrive\Bureau\chahed\image\chahed.jpeg" alt="Photo de profil">
+            <h1>Chahed Boukhchim</h1>
+            <p class="job">Étudiant(e) en 1ère année<br>Sciences Infirmières</p>
+        </div>
+
+        <div class="contact">
+            <h2>Contact</h2>
+
+            <p>
+                <i class="fas fa-envelope"></i>
+                <a href="mailto:yourmail@example.com">
+                    yourmail@example.com
+                </a>
+            </p>
+
+            <div class="social-icons">
+                <a href="https://instagram.com/yourusername" target="_blank">
+                    <i class="fab fa-instagram"></i>
+                </a>
+
+                <a href="https://facebook.com/yourusername" target="_blank">
+                    <i class="fab fa-facebook"></i>
+                </a>
+            </div>
+        </div>
+
+        <div class="skills">
+            <h2>Compétences</h2>
+            <ul>
+                <li>Soins de base</li>
+                <li>Travail en équipe</li>
+                <li>Communication</li>
+                <li>Empathie</li>
+                <li>Organisation</li>
+            </ul>
+        </div>
+
+        <div class="languages">
+            <h2>Langues</h2>
+            <ul>
+                <li>Arabe : Maternelle</li>
+                <li>Français : Bon niveau</li>
+                <li>Anglais : Intermédiaire</li>
+            </ul>
+        </div>
+    </aside>
+
+    <!-- RIGHT CONTENT -->
+    <main class="content">
+
+        <section>
+            <h2>Profil</h2>
+            <p>
+                Étudiant(e) motivé(e) en première année de sciences infirmières,
+                passionné(e) par le domaine de la santé et déterminé(e) à développer
+                des compétences professionnelles en soins infirmiers et accompagnement
+                des patients.
+            </p>
+        </section>
+
+        <section>
+            <h2>Formation</h2>
+
+            <div class="item">
+                <h3>Licence en Sciences Infirmières</h3>
+                <span>2025 - Présent</span>
+                <p>Institut Supérieur des Sciences Infirmières</p>
+            </div>
+
+            <div class="item">
+                <h3>Baccalauréat</h3>
+                <span>Année d'obtention</span>
+                <p>Lycée [Nom du lycée]</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Centres d’intérêt</h2>
+            <ul>
+                <li>Bénévolat</li>
+                <li>Lecture médicale</li>
+                <li>Activités communautaires</li>
+            </ul>
+        </section>
+
+    </main>
+
+</div>
+
+</body>
+</html>
